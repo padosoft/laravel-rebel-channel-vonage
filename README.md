@@ -1,5 +1,8 @@
 # Laravel Rebel — Vonage Channel
 
+> Official documentation: https://doc.laravel-rebel.padosoft.com
+
+
 > **Send phone verifications and SMS through Vonage, the Rebel way.** This package plugs [Vonage Verify](https://developer.vonage.com/en/verify/overview) (SMS / voice) and the [Vonage SMS API](https://developer.vonage.com/en/messaging/sms/overview) into [`laravel-rebel-channels`](https://github.com/padosoft/laravel-rebel-channels) as a `VerificationProvider` *and* a `MessageDeliveryChannel` — so you get Vonage's global delivery *plus* Rebel's fraud guard, rate limiting, fallback and audit on top. Part of the `padosoft/laravel-rebel-*` suite.
 
 <p align="center">
@@ -400,3 +403,4 @@ composer pint      # code style
 ```
 
 **License:** MIT — see [LICENSE](LICENSE). Part of the [`padosoft/laravel-rebel`](https://github.com/padosoft) suite.
+
